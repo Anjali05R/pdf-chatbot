@@ -1,0 +1,14 @@
+# --- secrets: NEVER commit your API key ---
+.streamlit/secrets.toml
+
+# --- python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- uploaded / temporary files ---
+uploaded.pdf
+
+# --- notebook checkpoints ---
+.ipynb_checkpoints/
